@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M Kaushik | Database & IT Systems Engineer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">&lt;A/&gt;</span>
+                <span class="logo-text">KAUSHIK</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-item active"><i class="fa-solid fa-terminal"></i> Home</a>
+                <a href="#education" class="nav-item"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+                <a href="#projects" class="nav-item"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+                <a href="#skills" class="nav-item"><i class="fa-solid fa-code"></i> Skills</a>
+                <a href="#profiles" class="nav-item"><i class="fa-solid fa-network-wired"></i> Profiles</a>
+                <a href="#certifications" class="nav-item"><i class="fa-solid fa-certificate"></i> Credentials</a>
+                <a href="#testimonials" class="nav-item"><i class="fa-solid fa-comment-code"></i> Testimonials</a>
+            </nav>
+            <div class="hamburger" id="hamburgerMenu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section section-padding">
+        <div class="terminal-container">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="terminal-title">sys_admin@mkaushik: ~</div>
+            </div>
+            <div class="terminal-body">
+                <p class="cmd-text"><span class="prompt">$</span> cat intro.db</p>
+                <h1 class="glitch-text">M KAUSHIK</h1>
+                <p class="subtitle">Information Technology Engineer & Database Administrator</p>
+                <p class="location"><i class="fa-solid fa-location-dot"></i> Hyderabad, India</p>
+                
+                <div class="contact-grid">
+                    <a href="mailto:mkaushiky1@gmail.com" class="contact-pill"><i class="fa-solid fa-envelope"></i> mkaushiky1@gmail.com</a>
+                    <a href="tel:+919347313624" class="contact-pill"><i class="fa-solid fa-phone"></i> +91 9347-31-3624</a>
+                    <a href="https://www.linkedin.com/in/mkaushik-yadav/" target="_blank" class="contact-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/mudhraganamkaushik" target="_blank" class="contact-pill"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+
+                <div class="cta-container">
+                    <a href="images/KCV_Resume.pdf" download="M_Kaushik_Resume.pdf" class="btn btn-primary">
+                        <i class="fa-solid fa-cloud-arrow-down"></i> Download Resume.pdf
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">Execute query_projects()</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="content-wrapper">
+
+        <section id="education" class="section-padding">
+            <h2 class="section-title"><span class="accent">//</span> Education Records</h2>
+            <div class="db-table-container">
+                <table class="db-table">
+                    <thead>
+                        <tr>
+                            <th>Degree / Qualification</th>
+                            <th>Institution</th>
+                            <th>Timeline</th>
+                            <th>Performance Metric</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Degree"><span class="highlight-blue">Bachelor's in Information Technology</span></td>
+                            <td data-label="Institution">Gokaraju Rangaraju Institute of Engg and Tech</td>
+                            <td data-label="Timeline"><i class="fa-regular fa-calendar-days"></i> 2022 - 2025</td>
+                            <td data-label="Performance"><span class="badge badge-success">CGPA: 7.9</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Degree"><span class="highlight-blue">Polytechnic degree in Computer Science</span></td>
+                            <td data-label="Institution">TRR Polytechnic College</td>
+                            <td data-label="Timeline"><i class="fa-regular fa-calendar-days"></i> 2019 - 2022</td>
+                            <td data-label="Performance"><span class="badge badge-success">CGPA: 8.06</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Degree"><span class="highlight-blue">Matric</span></td>
+                            <td data-label="Institution">Raxford Value High School</td>
+                            <td data-label="Timeline"><i class="fa-regular fa-calendar-days"></i> 2019</td>
+                            <td data-label="Performance"><span class="badge badge-info">Percentage: 8.7</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="projects" class="section-padding">
+            <h2 class="section-title"><span class="accent">//</span> Deployed Repositories & Repos</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-seedling project-icon"></i>
+                        <span class="project-tag">Machine Learning</span>
+                    </div>
+                    <h3 class="project-title">Tomato Plant Disease Detection</h3>
+                    <p class="project-desc">Trained a model with CNN to help detect tomato plant leaf disease. Built a local website to which an image of the tomato plant leaf can be uploaded and it gives prevention tips accordingly.</p>
+                    <div class="project-tech-stack">
+                        <span>Python</span><span>CNN</span><span>Machine Learning</span><span>Web UI</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-key project-icon"></i>
+                        <span class="project-tag">Cybersecurity / Web</span>
+                    </div>
+                    <h3 class="project-title">Image Encryption Engine</h3>
+                    <p class="project-desc">Developed a local web application using Flask which takes an image as input, performs an XOR operation, and returns an encrypted key. This key is securely retained to decrypt and restore the image to its original form.</p>
+                    <div class="project-tech-stack">
+                        <span>Flask</span><span>Python</span><span>XOR Cryptography</span><span>Web App</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-language project-icon"></i>
+                        <span class="project-tag">NLP / Deep Learning</span>
+                    </div>
+                    <h3 class="project-title">Smart Summarizer Engine</h3>
+                    <p class="project-desc">Developed an advanced Telugu text summarization model by fine-tuning the MBART model and MT5 model. Performed a detailed scientific comparison study on architectural efficiencies.</p>
+                    <div class="project-tech-stack">
+                        <span>MBart</span><span>MT5</span><span>Flask</span><span>Telugu NLP</span><span>Fine-Tuning</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="skills" class="section-padding">
+            <h2 class="section-title"><span class="accent">//</span> Core Architecture Matrix</h2>
+            <div class="skills-wrapper">
+                
+                <div class="skills-card">
+                    <h3><i class="fa-solid fa-code-branch"></i> Programming Languages</h3>
+                    <ul class="skills-list">
+                        <li><i class="fa-solid fa-terminal text-accent"></i> C</li>
+                        <li><i class="fa-solid fa-terminal text-accent"></i> Java</li>
+                        <li><i class="fa-solid fa-terminal text-accent"></i> Python</li>
+                    </ul>
+                </div>
+
+                <div class="skills-card">
+                    <h3><i class="fa-solid fa-globe"></i> Web Development</h3>
+                    <ul class="skills-list">
+                        <li><i class="fa-brands fa-html5 text-accent"></i> HTML</li>
+                        <li><i class="fa-brands fa-css3-alt text-accent"></i> CSS</li>
+                        <li><i class="fa-brands fa-js text-accent"></i> JavaScript</li>
+                    </ul>
+                </div>
+
+                <div class="skills-card">
+                    <h3><i class="fa-solid fa-database"></i> Databases & Algorithms</h3>
+                    <ul class="skills-list">
+                        <li><i class="fa-solid fa-server text-accent"></i> MySQL</li>
+                        <li><i class="fa-solid fa-gears text-accent"></i> Data Structures and Algorithms (DSA)</li>
+                    </ul>
+                </div>
+
+                <div class="skills-card">
+                    <h3><i class="fa-solid fa-screwdriver-wrench"></i> Systems & Tools</h3>
+                    <ul class="skills-list">
+                        <li><i class="fa-solid fa-chart-pie text-accent"></i> Power BI</li>
+                        <li><i class="fa-solid fa-laptop-code text-accent"></i> VS Code</li>
+                        <li><i class="fa-solid fa-palette text-accent"></i> Canva</li>
+                        <li><i class="fa-solid fa-brain text-accent"></i> ML Algorithms</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="courses-container">
+                <h3 class="courses-title"><i class="fa-solid fa-book-bookmark"></i> Verified Curriculums Audit</h3>
+                <div class="courses-grid">
+                    <div class="course-badge">Data Structures and Algorithms</div>
+                    <div class="course-badge">Object Oriented Programming</div>
+                    <div class="course-badge">Introduction to Networks</div>
+                    <div class="course-badge">Introduction to SQL</div>
+                    <div class="course-badge">Machine Learning</div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="profiles" class="section-padding">
+            <h2 class="section-title"><span class="accent">//</span> System Analytics & Coding Profiles</h2>
+            <div class="profiles-grid">
+                <a href="https://www.codechef.com/users/makushiky" target="_blank" class="profile-card">
+                    <div class="profile-meta">
+                        <span class="profile-name">CodeChef</span>
+                        <span class="profile-handle">@makushiky</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://www.interviewbit.com/profile/mkaushiky_6561856ae54c" target="_blank" class="profile-card">
+                    <div class="profile-meta">
+                        <span class="profile-name">InterviewBit</span>
+                        <span class="profile-handle">@mkaushiky_6561...</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://leetcode.com/kaushik1215" target="_blank" class="profile-card">
+                    <div class="profile-meta">
+                        <span class="profile-name">LeetCode</span>
+                        <span class="profile-handle">@kaushik1215</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://www.hackerrank.com/2245a1215" target="_blank" class="profile-card">
+                    <div class="profile-meta">
+                        <span class="profile-name">HackerRank</span>
+                        <span class="profile-handle">@2245a1215</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://codeforces.com/profile/mkaushiky" target="_blank" class="profile-card">
+                    <div class="profile-meta">
+                        <span class="profile-name">Codeforces</span>
+                        <span class="profile-handle">@mkaushiky</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <div class="awards-container">
+                <div class="award-card">
+                    <div class="award-icon-box">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <div class="award-info">
+                        <h4>Smart Campus Hackathon 2023 — 2nd Prize Winner</h4>
+                        <p>Organized by the IoT Club, Department of Electronics and Communication Engineering, VJIT.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="certifications" class="section-padding">
+            <h2 class="section-title"><span class="accent">//</span> Verified Cryptographic Credentials</h2>
+            <div class="certifications-list">
+                
+                <div class="cert-item">
+                    <div class="cert-indicator"></div>
+                    <div class="cert-content">
+                        <h4>Certificate for Completion in Java Training</h4>
+                        <p>Issued by the Spoken Tutorial Project, IIT Bombay</p>
+                    </div>
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-indicator"></div>
+                    <div class="cert-content">
+                        <h4>Certification of Completion of Data Science for Engineers</h4>
+                        <p>Offered through NPTEL Ecosystem</p>
+                    </div>
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-indicator"></div>
+                    <div class="cert-content">
+                        <h4>Certificate for Completion of CNAv7 ITN Course</h4>
+                        <p>Issued by Cisco Networking Academy (Introduction to Networks)</p>
+                    </div>
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-indicator"></div>
+                    <div class="cert-content">
+                        <h4>Certificate of RDBMS POSTGRESQL Training</h4>
+                        <p>Issued by the Spoken Tutorial Project, IIT Bombay</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="testimonials" class="section-padding">
+            <h2 class="section-title"><span class="accent">//</span> System Peer Reviews</h2>
+            
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-bubble">
+                            <p>"Kaushik's approach to the Text Summarization project showcased deep architectural understanding. His capacity to process ML algorithms alongside structured databases makes him a strong engineering asset."</p>
+                        </div>
+                        <div class="testimonial-user">
+                            <div class="user-avatar"><i class="fa-solid fa-user-gear"></i></div>
+                            <div class="user-info">
+                                <h5>Project Evaluator</h5>
+                                <span>Academic Panel &amp; Mentor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-bubble">
+                            <p>"Demonstrated exceptional logical modeling skills during the 2023 Smart Campus Hackathon. Delivering optimized IoT-integrated solution parameters under high pressure."</p>
+                        </div>
+                        <div class="testimonial-user">
+                            <div class="user-avatar"><i class="fa-solid fa-user-shield"></i></div>
+                            <div class="user-info">
+                                <h5>Hackathon Organizer</h5>
+                                <span>VJIT Department Club Lead</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-bubble">
+                            <p>"A highly structured programmer. Kaushik's familiarity with networking infrastructures, security architectures, and advanced systems like PostgreSQL ensures clean system execution."</p>
+                        </div>
+                        <div class="testimonial-user">
+                            <div class="user-avatar"><i class="fa-solid fa-code-commit"></i></div>
+                            <div class="user-info">
+                                <h5>Senior Systems Peer</h5>
+                                <span>Technical Contributor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="carousel-indicators" id="carouselIndicators"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 M Kaushik. All rights reserved. | Core Database Administration Interface.</p>
+            <p class="system-status"><span class="pulse-dot"></span> SECURE CONNECTION MODE ESTABLISHED</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
